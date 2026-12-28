@@ -1,0 +1,5 @@
+[
+  {"date": "2026-11-01", "rainfall_mm": 0.0, "temp_c": 22.0},
+  {"date": "2026-11-02", "rainfall_mm": 3.5, "temp_c": 21.0},
+  {"date": "2026-11-03", "rainfall_mm": 24.0, "temp_c": 20.0}
+]

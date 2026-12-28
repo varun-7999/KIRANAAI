@@ -1,0 +1,16 @@
+{
+  "name": "kirana-ai",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["client", "server"],
+  "scripts": {
+    "client": "npm run dev --workspace client",
+    "server": "npm run dev --workspace server",
+    "install:all": "npm install",
+    "dev": "npm run dev --workspace server"
+  },
+  "engines": {
+    "node": ">=18",
+    "npm": ">=9"
+  }
+}

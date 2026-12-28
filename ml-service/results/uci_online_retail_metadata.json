@@ -1,0 +1,75 @@
+{
+  "source": "UCI Online Retail II",
+  "source_url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+  "source_doi": "10.24432/C5CG6D",
+  "country_filter": "United Kingdom",
+  "rows_after_filter": 961223,
+  "item_ids": [
+    "84077",
+    "85123A",
+    "85099B",
+    "22197",
+    "23166"
+  ],
+  "item_summaries": {
+    "84077": {
+      "active_days": 450,
+      "span_days": 739,
+      "total_units": 101464.0
+    },
+    "85123A": {
+      "active_days": 603,
+      "span_days": 739,
+      "total_units": 92476.0
+    },
+    "85099B": {
+      "active_days": 587,
+      "span_days": 739,
+      "total_units": 89143.0
+    },
+    "22197": {
+      "active_days": 555,
+      "span_days": 739,
+      "total_units": 84149.0
+    },
+    "23166": {
+      "active_days": 120,
+      "span_days": 326,
+      "total_units": 77036.0
+    }
+  },
+  "date_start": "2011-01-18",
+  "date_end": "2011-07-16",
+  "calendar_days": 180,
+  "evaluation": {
+    "method": "rolling_origin_60_train_14_validation_14_test",
+    "train_days": 60,
+    "validation_days": 14,
+    "test_days": 14,
+    "fold_count": 7,
+    "fold_step_days": 14,
+    "models": [
+      "Lag-7",
+      "ARIMA",
+      "Prophet",
+      "XGBoost",
+      "LightGBM"
+    ],
+    "tuning": "XGBoost and LightGBM parameters selected on each fold's validation window; final fold models fit on train plus validation; test window untouched.",
+    "sales_definition": "Positive quantities from non-cancelled UK invoices aggregated by item and calendar day; non-sale days reindexed to zero."
+  },
+  "selected_parameters": {
+    "final_fold": {
+      "XGBoost": {
+        "max_depth": 2,
+        "n_estimators": 60,
+        "learning_rate": 0.05
+      },
+      "LightGBM": {
+        "num_leaves": 7,
+        "n_estimators": 60,
+        "learning_rate": 0.05
+      }
+    }
+  }
+}

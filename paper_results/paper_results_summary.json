@@ -1,0 +1,58 @@
+{
+  "dataset": "UCI Online Retail II",
+  "source_url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+  "source_doi": "10.24432/C5CG6D",
+  "country_filter": "United Kingdom",
+  "date_range": [
+    "2011-01-18",
+    "2011-07-16"
+  ],
+  "sku_count": 5,
+  "total_daily_rows": 900,
+  "rolling_origin_fold_count": 7,
+  "train_window_days": 60,
+  "validation_window_days": 14,
+  "test_window_days": 14,
+  "model_metrics": {
+    "LightGBM": {
+      "mean_rmse": 279.57597050856987,
+      "std_rmse": 174.39507775001493,
+      "mean_smape_pct": 122.5797416970091,
+      "std_smape_pct": 11.354881192660253,
+      "mean_wape_pct": 121.4151275219976,
+      "std_wape_pct": 21.56481710523175
+    },
+    "ARIMA": {
+      "mean_rmse": 303.621264798308,
+      "std_rmse": 223.08729318531806,
+      "mean_smape_pct": 118.68888873792234,
+      "std_smape_pct": 13.805782785207514,
+      "mean_wape_pct": 146.02877526916137,
+      "std_wape_pct": 41.8847714414764
+    },
+    "Prophet": {
+      "mean_rmse": 349.394904119983,
+      "std_rmse": 191.57726617033538,
+      "mean_smape_pct": 122.25036882187617,
+      "std_smape_pct": 12.071555742419221,
+      "mean_wape_pct": 154.71131514135328,
+      "std_wape_pct": 55.30358051795619
+    },
+    "Lag-7": {
+      "mean_rmse": 457.03062427745544,
+      "std_rmse": 243.408333931913,
+      "mean_smape_pct": 115.60543056667275,
+      "std_smape_pct": 14.484455138481147,
+      "mean_wape_pct": 159.05349858200128,
+      "std_wape_pct": 76.53237149402385
+    },
+    "XGBoost": {
+      "mean_rmse": 424.0290835195052,
+      "std_rmse": 239.26121166117971,
+      "mean_smape_pct": 120.20114944686239,
+      "std_smape_pct": 8.883104361102221,
+      "mean_wape_pct": 180.12338112261702,
+      "std_wape_pct": 128.67815805617255
+    }
+  }
+}
